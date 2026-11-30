@@ -178,6 +178,7 @@ See the advise for writing here: [WritingThesis](GraduateStudents.html#WritingTh
 
 ### Examples of past FYP reports, presentations, etc {: #subsection-28 }
 
+1. 2026 Nov FYP video by Wallace Kwek Chong Yee. [YouTube](https://www.youtube.com/watch?v=3XABwqMHLQA), [Slides](https://www.dropbox.com/scl/fi/53cbh894oyjdaqfyljecy/WallaceKwek_FYP_Presentation_Finalised_v2.pptx?rlkey=gzsk1qplmtl4ihm3fmrdgvppz&dl=0). The slides are nicely animated to illustrate a good overview of the problem/solution.
 1. 2026 May FYP video example by SIH Jia Qi, repo of report,slides, etc [GitHub](https://github.com/sihjiaqi/ntu-fyp-asr-cicd.git), see style and coherence [Youtube](https://youtube.com/watch?v=JOnd_1Tmk1k?feature=youtu.be) [Report](https://www.dropbox.com/scl/fi/jvfmljsjp105ppiucvoy7/FYP_May2026_SihJiaQi.pdf?rlkey=k62ysqcfdz7k8zji80i9wkggd&dl=0), [Video Recording](https://youtu.be/obxLfOlkDys)
 1. 2026 May example by REP Student group (4 pax) - nice presentation of group project - [Slides](https://www.dropbox.com/scl/fi/fdi8j38mkwwnqh3sriswe/RCP-Presentation_2025_BirdSound.pdf?rlkey=rsllrdr4j6osqgsfcpyhixmoa&dl=0)
 1. 2025 May example by Edmund Tey Li Zhang - nice presentation slides/video/Github, pls see style (for dev type of projects) - [Github](https://github.com/crockie/fyp)
