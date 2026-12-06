@@ -77,15 +77,15 @@ Some of our previous works:
 1. [Prof Zhong Xionghu](https://scholar.google.com.sg/citations?user=V-ISRXwAAAAJ), Hunan University, China. Microphone Array DOA and diarization. (2019~)
 1. [Dr Ma Bin](https://www.linkedin.com/in/bin-ma-b278a44b/), Alibaba. Robust End-to-End Code switch ASR (2018~)
 1. [Prof Huang Hao](https://scholar.google.com/citations?user=gCxEFxIAAAAJ), Xinjiang University. PhD students exchange - Code switch ASR and classification (2018~) - multiple student exchanges
-1. [Prof Xie Lei](http://www.nwpu-aslp.org/lxie/), Northwestern Polytechnic, Xian, China. PhD students exchange - ASR (2015~) - multiple CSC student exchanges
+1. [Prof Xie Lei](https://www.npu-aslp.org/staff) Northwestern Polytechnic, Xian, China. PhD students exchange - ASR (2015~) - multiple CSC student exchanges
 
 ### Past Collaborators {: #Past_collaborator }
 
+1. [A/Prof Lee KongAik](https://www.linkedin.com/in/kong-aik-lee-3b49a868), HK Poly Uni (Speaker Anonymisation, SV, DeepFake (2023~Nov2026)) - supervision of Tuan, Nikita
 1. [Prof Wang Longbiao](http://cic.tju.edu.cn/faculty/wanglongbiao/experiences.html), Tianjin University, China. PhD students exchange - Emotion recognition (2016~2025) - exchange of CSC students
 1. [A/Prof Sun Linhui](https://www.researchgate.net/profile/Linhui-Sun-3), (Speech Enhancement (2022~2025)) - as visiting Prof in CCDS
 1. [A/Prof Li Ming](https://faculty.dukekunshan.edu.cn/faculty_profiles/ming-li), Duke-Kunshan (Deep Fake, (2023~2025)) - MEng Student to CCDS
 1. [A/Prof Wu Zhizheng](https://drwuz.com/), CUHK (TTS, (2023~2025)) - on TTS
-1. [A/Prof Lee KongAik](https://www.linkedin.com/in/kong-aik-lee-3b49a868), HK Poly Uni (Speaker Anonymisation, SV, DeepFake (2023~Nov2026)) - supervision of Tuan, Nikita
 1. [Prof XI Wei](https://gr.xjtu.edu.cn/web/xiwei), Xian JiaoTong University, China. CSC PhD students exchange - self-supervised learning
 1. [Dr Raphael Banchs](https://www.linkedin.com/in/rafaelbanchs/), ChatBot.
 1. [Prof Lee Chin Hui](https://chl.ece.gatech.edu/), Robust ASR (~2008-2015)
