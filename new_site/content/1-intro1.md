@@ -23,12 +23,24 @@ I am a PhD supervisor and PI for 4 AIR projects in Alibaba (达摩院) NTU-Joint
 
 Was the recipient of the Tan Chin Tuan fellowship (2007) to visit Tsinghua University, the JSPS travel grant award (2008) to visit Tokyo Institute of Technology, and the Merlion Singapore-France research collaboration award in 2009.
 
-What others say about me: [LinkedIn](https://www.linkedin.com/in/eng-siong-chng-a61a92/?originalSubdomain=sg), [Google Scholar](https://scholar.google.com/citations?user=FJodrCcAAAAJ), [Semantic Scholar](https://www.semanticscholar.org/author/Chng-Eng-Siong/1742722) [Research.com](https://research.com/u/eng-siong-chng)
+What others say about me: [LinkedIn](https://www.linkedin.com/in/eng-siong-chng-a61a92/?originalSubdomain=sg), [Google Scholar](https://scholar.google.com/citations?user=FJodrCcAAAAJ), [Semantic Scholar](https://www.semanticscholar.org/author/Chng-Eng-Siong/1742722) [Research.com](https://research.com/u/eng-siong-chng), [ORCID](https://orcid.org/0000-0001-6257-7399)
 
-Lastly, some [pictures of the team and various bikes rode](https://www.dropbox.com/scl/fi/xl3tbh9uapwnbuaawu9u0/CES_WebMain_Images.pdf?rlkey=mgr6pjkofnl614wxn59b2pprv&dl=0) across the years. [pictures BBQ 2013](https://www.dropbox.com/scl/fi/kz987sjackr6i6e3ozbbg/April2013_BBQ.JPG?rlkey=tryuve3yiw342jepfkzujx1ha&dl=0),
-[pictures BBQ 2025](https://www.dropbox.com/scl/fi/u7ip8ssthr2hovldzjhwu/Aug2025_BBQ.jpg?rlkey=pjg5fjsnrsae2d2pcu7clqyjo&dl=0). [pictures from ICASSP 2019, and team 2020](https://www.dropbox.com/s/166czh4ggshnhu0/pictures_2019_2020.pdf?dl=0). [2019 Khassan Farewell](
-https://www.dropbox.com/scl/fi/2ekbz7glkr9ze95yz5b8e/2019_JulyKhassanFarewell.jpg?rlkey=bgvv6pe7tzw1hioitqtsloix4&dl=0)
-https://www.dropbox.com/scl/fi/bcg9jvf7fuq9nezldpcj7/Grp_ICASSP_2022.docx?rlkey=b8qu3kat4p41yu7topdwqj0ov?dl=0).
+Lastly, some [pictures of the team and various bikes rode](https://www.dropbox.com/scl/fi/xl3tbh9uapwnbuaawu9u0/CES_WebMain_Images.pdf?rlkey=mgr6pjkofnl614wxn59b2pprv&dl=0) across the years.
+ [BBQ 2008](https://www.dropbox.com/scl/fi/ifmp5f3xcexs9cgx8qj5t/2007_Dec_bbq_small.JPG?rlkey=pd6y4p74slhjhxxyu8i7k1qlf&dl=0)
+ [CNY 2008 CES](https://www.dropbox.com/scl/fi/xoq0ctk2loblxochx1jp6/2008_CNY_small.JPG?rlkey=k492sxy5gkt4g5u9pk9fydcgw&dl=0)
+ [BBQ 2009](https://www.dropbox.com/scl/fi/zqs7a2go5yrgufgqh2n8w/2009_Dec_BBQ.JPG?rlkey=d44zghzxelapmhfm2t87eligt&dl=0),
+ [BBQ 2012](https://www.dropbox.com/scl/fi/9ev3vksdhvmgile42ehya/2012_Sep_BBQ.JPG?rlkey=qztippv85viuprvpqvhhcvqz5&dl=0),
+ [BBQ 2013](https://www.dropbox.com/scl/fi/kz987sjackr6i6e3ozbbg/April2013_BBQ.JPG?rlkey=tryuve3yiw342jepfkzujx1ha&dl=0),
+ [BBQ 2014](https://www.dropbox.com/scl/fi/xiy8tw2ru1b3899zl56b5/2014_Dec_BBQ.jpg?rlkey=icw4vvbvtlrz2d12yj0o9pt5r&dl=0),
+ [Wu Zhizheng Farewell,2015](https://www.dropbox.com/scl/fi/guenlao23o8hmbie71504/2015_WuZZ_Farewell.jpg?rlkey=4d0mq2361daix31w358l55s7f&dl=0).
+ [Ben's farewell, 2016](https://www.dropbox.com/scl/fi/pivw4dvbhtebilllkc4y5/2016_Apr_Ben_Farewell.jpg?rlkey=3fd8r2e3ngz0xkbiemem98851&dl=0)
+ [2017 Ha's farwwell](https://www.dropbox.com/scl/fi/4zr1ume7ofevoqdqfprco/2017_March_HaDefence.jpg?rlkey=y2q6fsir9189fy1jkai3y7aly&dl=0)
+ [2017 XiaoXiong's farewell] (https://www.dropbox.com/scl/fi/crru9lhlnnv5u67cy6wz9/2017_March_XXFarewellBBQ.jpg?rlkey=xerjv8lpn13atkof59cw62ahl&dl=0)
+ [2018 CNY Haizhou](https://www.dropbox.com/scl/fi/dwu8a8w872oxx1ntrmk0y/2018_cny_HaizhouHouse.jpg?rlkey=m3fgc4vy6p16vdizlq8v1uulp&dl=0)
+[2019 Khassan Farewell](
+https://www.dropbox.com/scl/fi/2ekbz7glkr9ze95yz5b8e/2019_JulyKhassanFarewell.jpg?rlkey=bgvv6pe7tzw1hioitqtsloix4&dl=0),
+[pictures from ICASSP 2019, and team 2020](https://www.dropbox.com/s/166czh4ggshnhu0/pictures_2019_2020.pdf?dl=0), 
+[BBQ 2025](https://www.dropbox.com/scl/fi/u7ip8ssthr2hovldzjhwu/Aug2025_BBQ.jpg?rlkey=pjg5fjsnrsae2d2pcu7clqyjo&dl=0).
 
 **How to find me?**
 
