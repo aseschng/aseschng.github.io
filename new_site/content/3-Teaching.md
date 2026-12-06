@@ -156,7 +156,10 @@ and out to see 'where' and what are we talking about without losing context, i.e
     1. Have a demo video showcasing what happens - 0:02:09 ~ heavily edit it with highlight text to show whats happening (ensure font not too small, and have boxes to show whats important). Do not just capture the screen, ensure the focus of the examiner is on whats important to take note
 
 1. Recently (2026), many students used Claude to generate nice animation of pipeline and used it to describe the flow of their work.
-Its informative and clear. See what Clause did: Example - Using Claude to generate a html page to illustrate a pipeline - its very cool! [Chinese Demo](https://www.dropbox.com/scl/fi/cozspxm9m4eby3kylfbg4/Ex_pipeline_chinese.html?rlkey=myuinfawle10d3509vwks8e93&dl=0), [English Demo](https://www.dropbox.com/scl/fi/kq21be2ow1x0k7mrtmz8t/Ex_pipeline_english.html?rlkey=yxsujqyxcns2tm0xhjmjx3jt1&dl=0).
+Its informative and clear. Example - Using Claude to generate a html page to illustrate a pipeline - its very cool! 
+    1. [Chinese Demo](https://www.dropbox.com/scl/fi/cozspxm9m4eby3kylfbg4/Ex_pipeline_chinese.html?rlkey=myuinfawle10d3509vwks8e93&dl=0). 
+    1. [English Demo](https://www.dropbox.com/scl/fi/kq21be2ow1x0k7mrtmz8t/Ex_pipeline_english.html?rlkey=yxsujqyxcns2tm0xhjmjx3jt1&dl=0).
+    1. Example: Seow 2026's [prompt used](https://www.dropbox.com/scl/fi/1akudyzvyzubw837kxdpd/2026_SeowDemo_Prompt.txt?rlkey=41q69dsu43qp9lh4esns28j4t&dl=0), and [HTML Demo](https://www.dropbox.com/scl/fi/dv1jyhb57mjouq15gfsaa/2026_SeowDemo_StockTradingFYP.html?rlkey=vxereei363zn9k0j6h8zf8o9v&dl=0)
 
 1. To prepare, I suggest you make a video of your own presentation and watch it as rehearsal. See examples of previous students FYP presentation in the section below.
 
@@ -178,7 +181,8 @@ See the advise for writing here: [WritingThesis](GraduateStudents.html#WritingTh
 
 ### Examples of past FYP reports, presentations, etc {: #subsection-28 }
 
-1. 2026 Nov FYP video by Wallace Kwek Chong Yee. [YouTube](https://www.youtube.com/watch?v=3XABwqMHLQA), [Slides](https://www.dropbox.com/scl/fi/53cbh894oyjdaqfyljecy/WallaceKwek_FYP_Presentation_Finalised_v2.pptx?rlkey=gzsk1qplmtl4ihm3fmrdgvppz&dl=0). The slides are nicely animated to illustrate a good overview of the problem/solution.
+1. 2026 Nov FYP by Max Wong Junlin [YouTube](https://www.youtube.com/watch?v=1EtaKF5tFCg), and his GitHub page showing the [demo](https://github.com/maxpicy/FYP-presentation-demo)
+1. 2026 Nov FYP video by Wallace Kwek Chong Yee. [YouTube](https://youtu.be/qEL6wjPIdHc?si=VQkM1toqvXADELP5), [Slides](https://www.dropbox.com/scl/fi/53cbh894oyjdaqfyljecy/WallaceKwek_FYP_Presentation_Finalised_v2.pptx?rlkey=gzsk1qplmtl4ihm3fmrdgvppz&dl=0). The slides are nicely animated to illustrate a good overview of the problem/solution.
 1. 2026 May FYP video example by SIH Jia Qi, repo of report,slides, etc [GitHub](https://github.com/sihjiaqi/ntu-fyp-asr-cicd.git), see style and coherence [Youtube](https://youtube.com/watch?v=JOnd_1Tmk1k?feature=youtu.be) [Report](https://www.dropbox.com/scl/fi/jvfmljsjp105ppiucvoy7/FYP_May2026_SihJiaQi.pdf?rlkey=k62ysqcfdz7k8zji80i9wkggd&dl=0), [Video Recording](https://youtu.be/obxLfOlkDys)
 1. 2026 May example by REP Student group (4 pax) - nice presentation of group project - [Slides](https://www.dropbox.com/scl/fi/fdi8j38mkwwnqh3sriswe/RCP-Presentation_2025_BirdSound.pdf?rlkey=rsllrdr4j6osqgsfcpyhixmoa&dl=0)
 1. 2025 May example by Edmund Tey Li Zhang - nice presentation slides/video/Github, pls see style (for dev type of projects) - [Github](https://github.com/crockie/fyp)
