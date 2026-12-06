@@ -25,7 +25,10 @@ Was the recipient of the Tan Chin Tuan fellowship (2007) to visit Tsinghua Unive
 
 What others say about me: [LinkedIn](https://www.linkedin.com/in/eng-siong-chng-a61a92/?originalSubdomain=sg), [Google Scholar](https://scholar.google.com/citations?user=FJodrCcAAAAJ), [Semantic Scholar](https://www.semanticscholar.org/author/Chng-Eng-Siong/1742722) [Research.com](https://research.com/u/eng-siong-chng)
 
-Lastly, some [pictures of the team and various bikes rode](https://www.dropbox.com/scl/fi/xl3tbh9uapwnbuaawu9u0/CES_WebMain_Images.pdf?rlkey=mgr6pjkofnl614wxn59b2pprv&dl=0) across the years. [pictures BBQ 2013](https://www.dropbox.com/scl/fi/oe5p85ohry3gardy192ro/Pictures_BBQ_2013.docx?rlkey=srqrmx15wvlm3b4llu4gy1gu4?dl=0). [pictures BBQ 2025](https://www.dropbox.com/scl/fi/gpywmfdfwoyawgradybas/Grp_2025.docx?rlkey=tppxy5rzcwm1c5vo0cfqi4rrb?dl=0). [pictures from ICASSP 2019, and team 2020](https://www.dropbox.com/s/166czh4ggshnhu0/pictures_2019_2020.pdf?dl=0). 2022 (ICASSP) [pictures from ICASSP 2022 and HCM](https://www.dropbox.com/scl/fi/bcg9jvf7fuq9nezldpcj7/Grp_ICASSP_2022.docx?rlkey=b8qu3kat4p41yu7topdwqj0ov?dl=0).
+Lastly, some [pictures of the team and various bikes rode](https://www.dropbox.com/scl/fi/xl3tbh9uapwnbuaawu9u0/CES_WebMain_Images.pdf?rlkey=mgr6pjkofnl614wxn59b2pprv&dl=0) across the years. [pictures BBQ 2013](https://www.dropbox.com/scl/fi/kz987sjackr6i6e3ozbbg/April2013_BBQ.JPG?rlkey=tryuve3yiw342jepfkzujx1ha&dl=0),
+[pictures BBQ 2025](https://www.dropbox.com/scl/fi/u7ip8ssthr2hovldzjhwu/Aug2025_BBQ.jpg?rlkey=pjg5fjsnrsae2d2pcu7clqyjo&dl=0). [pictures from ICASSP 2019, and team 2020](https://www.dropbox.com/s/166czh4ggshnhu0/pictures_2019_2020.pdf?dl=0). [2019 Khassan Farewell](
+https://www.dropbox.com/scl/fi/2ekbz7glkr9ze95yz5b8e/2019_JulyKhassanFarewell.jpg?rlkey=bgvv6pe7tzw1hioitqtsloix4&dl=0)
+https://www.dropbox.com/scl/fi/bcg9jvf7fuq9nezldpcj7/Grp_ICASSP_2022.docx?rlkey=b8qu3kat4p41yu7topdwqj0ov?dl=0).
 
 **How to find me?**
 
