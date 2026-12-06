@@ -34,7 +34,7 @@ Lastly, some [pictures bikes I rode](https://www.dropbox.com/scl/fi/xl3tbh9uapwn
  [BBQ 2014](https://www.dropbox.com/scl/fi/xiy8tw2ru1b3899zl56b5/2014_Dec_BBQ.jpg?rlkey=icw4vvbvtlrz2d12yj0o9pt5r&dl=0),
  [Wu Zhizheng Farewell,2015](https://www.dropbox.com/scl/fi/guenlao23o8hmbie71504/2015_WuZZ_Farewell.jpg?rlkey=4d0mq2361daix31w358l55s7f&dl=0),
  [Ben's farewell, 2016](https://www.dropbox.com/scl/fi/pivw4dvbhtebilllkc4y5/2016_Apr_Ben_Farewell.jpg?rlkey=3fd8r2e3ngz0xkbiemem98851&dl=0),
- [2017 Ha's farwwell](https://www.dropbox.com/scl/fi/4zr1ume7ofevoqdqfprco/2017_March_HaDefence.jpg?rlkey=y2q6fsir9189fy1jkai3y7aly&dl=0),
+ [2017 Ha's farewell](https://www.dropbox.com/scl/fi/4zr1ume7ofevoqdqfprco/2017_March_HaDefence.jpg?rlkey=y2q6fsir9189fy1jkai3y7aly&dl=0),
  [2017 XiaoXiong's farewell] (https://www.dropbox.com/scl/fi/crru9lhlnnv5u67cy6wz9/2017_March_XXFarewellBBQ.jpg?rlkey=xerjv8lpn13atkof59cw62ahl&dl=0)
  [2018 CNY Haizhou](https://www.dropbox.com/scl/fi/dwu8a8w872oxx1ntrmk0y/2018_cny_HaizhouHouse.jpg?rlkey=m3fgc4vy6p16vdizlq8v1uulp&dl=0)
 [2019 Khassan Farewell](https://www.dropbox.com/scl/fi/2ekbz7glkr9ze95yz5b8e/2019_JulyKhassanFarewell.jpg?rlkey=bgvv6pe7tzw1hioitqtsloix4&dl=0),
