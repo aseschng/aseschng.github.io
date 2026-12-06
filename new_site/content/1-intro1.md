@@ -39,6 +39,8 @@ Lastly, some [pictures bikes I rode](https://www.dropbox.com/scl/fi/xl3tbh9uapwn
  [2018 CNY Haizhou](https://www.dropbox.com/scl/fi/dwu8a8w872oxx1ntrmk0y/2018_cny_HaizhouHouse.jpg?rlkey=m3fgc4vy6p16vdizlq8v1uulp&dl=0)
 [2019 Khassan Farewell](https://www.dropbox.com/scl/fi/2ekbz7glkr9ze95yz5b8e/2019_JulyKhassanFarewell.jpg?rlkey=bgvv6pe7tzw1hioitqtsloix4&dl=0),
 [pictures from ICASSP 2019, and team 2020](https://www.dropbox.com/s/166czh4ggshnhu0/pictures_2019_2020.pdf?dl=0), 
+[BBQ2022](https://www.dropbox.com/scl/fi/pl1botu98ea3dl74x1lwk/2022_JuneBBQ.jpg?rlkey=0geb5g8zokvwhvcooayjw0c6g&dl=0),
+[2022June_Team](https://www.dropbox.com/scl/fi/lad2ul04isze2tzyp6upn/2022_June_TeamSg.jpg?rlkey=53uukx49fr98octe4owq9m10c&dl=0),
 [BBQ 2025](https://www.dropbox.com/scl/fi/u7ip8ssthr2hovldzjhwu/Aug2025_BBQ.jpg?rlkey=pjg5fjsnrsae2d2pcu7clqyjo&dl=0).
 
 **How to find me?**
