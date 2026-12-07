@@ -37,17 +37,18 @@ Recently I found some websites for scientific writing: they are very good - [Chr
 
 Examples of past PhD students praparation for their QE and thesis writing below:
 
-1. Fabian's tool for PhD thesis preparation: [Fabian's LLM skill for thesis checking](https://github.com/FabianRitter/supervisor-agent)
+1. Peng Yizhou (2026 Dec) for QE thesis preparation [Yizhou's skill for QE thesis](https://github.com/pengyizhou/qe-thesis-skills)
+1. Fabian's tool (2026 Aug) for PhD thesis preparation: [Fabian's LLM skill for thesis checking](https://github.com/FabianRitter/supervisor-agent)
 1. Aaron's Kwok (PhD, submitted 2025) github documenting his thesis writing journey: [Aaron's Tutorial for writing thesis](https://github.com/cyaaronk/thesis_writing_tutorial)
 1. Trong Duc Tuan [github for QE (2024)](https://github.com/ductuantruong/QE_archives) preparation for his QE thesis, slides, and presentation
-1. Fabian RITTER's [github for QE](https://github.com/FabianRitter/NTU_QE_PRESENTATION/tree/main) preparation for his QE thesis, slides, and presentation (2024).
-1. Andrew Koh Jin Jie's [github for QE](https://github.com/dhecloud/SCSE_QE_Presentation) preparation for his QE thesis, slides, and presentation (May 2021).
-1. [Zhao Yingzhu](https://www.linkedin.com/in/yingzhuzhaophd/) preparation for her QE thesis (July 2020): [Preparation Suggestions](https://www.dropbox.com/s/fsq3u54k78g8bsi/Yingzhu_Preparation_QE_slides.docx?dl=0) and [QE Presentation Slides](https://www.dropbox.com/s/wuun6tzmapronyw/Yingzhu_QE.pptx?dl=0) and [Youtube Link presentation](https://youtu.be/iddullfEaCo)and [Thesis](https://www.dropbox.com/s/blucrqzkq46mjka/Yingzhu_main_QE_report_June2020.pdf?dl=0)
-1. [Khassan Yerbolat](https://www.linkedin.com/in/khassanov/)'s experience for his QE and PhD presentation:
+1. Fabian RITTER's [github for QE 2023](https://github.com/FabianRitter/NTU_QE_PRESENTATION/tree/main) preparation for his QE thesis, slides, and presentation (2024).
+1. Andrew Koh Jin Jie's [github for QE 2021](https://github.com/dhecloud/SCSE_QE_Presentation) preparation for his QE thesis, slides, and presentation (May 2021).
+1. [Zhao Yingzhu QE thesis preparation 2020](https://www.linkedin.com/in/yingzhuzhaophd/) preparation for her QE thesis (July 2020): [Preparation Suggestions](https://www.dropbox.com/s/fsq3u54k78g8bsi/Yingzhu_Preparation_QE_slides.docx?dl=0) and [QE Presentation Slides](https://www.dropbox.com/s/wuun6tzmapronyw/Yingzhu_QE.pptx?dl=0) and [Youtube Link presentation](https://youtu.be/iddullfEaCo)and [Thesis](https://www.dropbox.com/s/blucrqzkq46mjka/Yingzhu_main_QE_report_June2020.pdf?dl=0)
+1. [Khassan Yerbolat 2017,2020](https://www.linkedin.com/in/khassanov/)'s experience for his QE and PhD presentation:
     1. QE preparation: [List of Questions](https://www.dropbox.com/s/bjmetxhv8bgvfcl/Khassan_Ex_ch1_Jan2017_Analysis.txt?dl=0) and [Initial Draft QE](https://www.dropbox.com/s/73o1jjc4288zq1i/Khassan_Ex_ch1_Jan2017.pdf?dl=0)
     1. Khassan's final [PhD thesis](https://www.dropbox.com/s/nc6hijq2l6q18ip/Khassan_FinalAmended_Thesis_May2020.pdf?dl=0), and an example of [reply](https://www.dropbox.com/s/6cq9v5syu0plqr9/Khassan_ReplyExaminer3.pdf?dl=0), for examiner.
     1. During COVID lockdown (April 2020) he presented his PhD defence. The presentation was clear, and coherent. See the [Questions](https://www.dropbox.com/s/qae9jr1r1lwldha/Khassan_PhD_Slides_Questions.pptx?dl=0) used to guide its development, [Slides](https://www.dropbox.com/s/7ynga8owf7a6u76/Khassan_PhD_SlidesApril2020.pptx?dl=0) and finally the [Online Presentation](https://www.youtube.com/watch?v=1Dm16krGgv0).
-1. [Chong Tze Yuang](https://www.linkedin.com/in/tze-yuang-chong-4b9b2a61/) preparation for his PhD thesis (2018): [List of questions](https://www.dropbox.com/s/sa03lfvjqywes2g/chong_Questions.pdf?dl=0) and [Power point preparations for thesis](https://www.dropbox.com/s/xns7rqz6sycfp5y/chong_ThesisOutlineSlides.pptx?dl=0) and [thesis](https://www.dropbox.com/s/9ur3bon1whthsk8/2018_June_ChongTzeYuangPhDThesis.pdf?dl=0)and [Presentation Slides](https://www.dropbox.com/s/m8y59n6nv0kqjdu/2018_June_ChongTzeYuang_Presentation.pptx?dl=0)
+1. [Chong Tze Yuang 2018](https://www.linkedin.com/in/tze-yuang-chong-4b9b2a61/) preparation for his PhD thesis (2018): [List of questions](https://www.dropbox.com/s/sa03lfvjqywes2g/chong_Questions.pdf?dl=0) and [Power point preparations for thesis](https://www.dropbox.com/s/xns7rqz6sycfp5y/chong_ThesisOutlineSlides.pptx?dl=0) and [thesis](https://www.dropbox.com/s/9ur3bon1whthsk8/2018_June_ChongTzeYuangPhDThesis.pdf?dl=0)and [Presentation Slides](https://www.dropbox.com/s/m8y59n6nv0kqjdu/2018_June_ChongTzeYuang_Presentation.pptx?dl=0)
 
 ### How to prepare your Slides for QE and final Defence {: #HowPrepareSlides }
 
