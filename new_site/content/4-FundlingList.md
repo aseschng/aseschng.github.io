@@ -5,8 +5,9 @@ id: FundlingList
 
 ## Current Fundings {: #Current_Fundings }
 
+1. Nov 2026 - Nov 2029, Project Foundry , DSO, Amount: S$1.35M, PI
 1. Jul 2023 - Jul 2027, Project ANPASSEN - THE DEVELOPMENT OF ROBUST END-TO-END AUTOMATIC SPEECH RECOGNITION (E2E ASR) SYSTEMS , DSO, Amount: S$976K, PI
-1. May 2025 - May 2027, , Schaffer, Amount: ???, PI
+1. May 2025 - May 2027, Schaffer, Target speaker extraction under factory noise, Amount: 500K, PI
 
 ## Past Fundings {: #Past_Fundings }
 
