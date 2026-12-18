@@ -53,7 +53,9 @@ Examples of past PhD students praparation for their QE and thesis writing below:
 ### How to prepare your Slides for QE and final Defence {: #HowPrepareSlides }
 
 1. Example: Suggestions for your slides: [word document](https://www.dropbox.com/scl/fi/n98npmgpdc8vzp8ju4b8m/Suggestions_forSlides.docx?rlkey=ohuw5ugoi0io0blll8pyt5lrk&dl=1). Good example from Hu Yuchen PhD defence (2025) [Slides](https://www.dropbox.com/scl/fi/81dszcmk7ih9jj035gcdr/2025_HuYuchen_OralDefenceSlides.pdf?rlkey=mq05fxii8ree0dcdiq1slj3pj&dl=1)
-1. Example - Using Claude to generate a html page to illustrate a pipeline - its very cool! [Chinese Demo](https://www.dropbox.com/scl/fi/cozspxm9m4eby3kylfbg4/Ex_pipeline_chinese.html?rlkey=myuinfawle10d3509vwks8e93&dl=1), [English Demo](https://www.dropbox.com/scl/fi/kq21be2ow1x0k7mrtmz8t/Ex_pipeline_english.html?rlkey=yxsujqyxcns2tm0xhjmjx3jt1&dl=1).
+1. Example - Using Claude to generate a html page to illustrate a pipeline - its very cool! [Chinese Demo](https://www.dropbox.com/scl/fi/cozspxm9m4eby3kylfbg4/Ex_pipeline_chinese.html?rlkey=myuinfawle10d3509vwks8e93&dl=1), [English Demo](https://www.dropbox.com/scl/fi/kq21be2ow1x0k7mrtmz8t/Ex_pipeline_english.html?rlkey=yxsujqyxcns2tm0xhjmjx3jt1&dl=1). See the prompt used by a FYP student to create his illustration with prompt examples:
+[Soh ZiXiang FYP 2026](https://github.com/SohZiXiang/magor-zixiang-fyp-2026/tree/main/Presentation)
+
 1. Khassan's example: how to prepare for PhD presentation (typically 40-45 mins). During COVID lockdown (April 2020) he presented his PhD defence. The presentation was clear, and coherent. See the [Questions](https://www.dropbox.com/s/qae9jr1r1lwldha/Khassan_PhD_Slides_Questions.pptx?dl=1) used to guide its development, [Slides](https://www.dropbox.com/s/7ynga8owf7a6u76/Khassan_PhD_SlidesApril2020.pptx?dl=1) and finally the [Online Presentation](https://www.youtube.com/watch?v=1Dm16krGgv0).
 1. TianRui's slides (2025) showing clarity in figures and information. This style is very good: [pdf document](https://www.dropbox.com/scl/fi/vfl3gvltiauhsgsjjldgd/Slides_2025_TTS-Tianrui-Wang.pdf?rlkey=1v1mrmu76ored30hjo1dyen6y?dl=1)
 
@@ -162,6 +164,8 @@ Its informative and clear. Example - Using Claude to generate a html page to ill
     1. [Chinese Demo](https://www.dropbox.com/scl/fi/cozspxm9m4eby3kylfbg4/Ex_pipeline_chinese.html?rlkey=myuinfawle10d3509vwks8e93&dl=1). 
     1. [English Demo](https://www.dropbox.com/scl/fi/kq21be2ow1x0k7mrtmz8t/Ex_pipeline_english.html?rlkey=yxsujqyxcns2tm0xhjmjx3jt1&dl=1).
     1. Example: Seow 2026's [prompt used](https://www.dropbox.com/scl/fi/1akudyzvyzubw837kxdpd/2026_SeowDemo_Prompt.txt?rlkey=41q69dsu43qp9lh4esns28j4t&dl=1), and [HTML Demo](https://www.dropbox.com/scl/fi/dv1jyhb57mjouq15gfsaa/2026_SeowDemo_StockTradingFYP.html?rlkey=vxereei363zn9k0j6h8zf8o9v&dl=1)
+    1. Example: 2026 Dec FYP student Soh ZiXiang  create his illustration with prompt examples:
+[FYP 2026 git repo](https://github.com/SohZiXiang/magor-zixiang-fyp-2026/tree/main/Presentation)
 
 1. To prepare, I suggest you make a video of your own presentation and watch it as rehearsal. See examples of previous students FYP presentation in the section below.
 
